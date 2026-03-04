@@ -2,6 +2,7 @@
 import './App.css'
 import CollegeBasketballTeams from './CollegeBasketballTeams.json'
 
+/* Interface so the data is consistent */
 interface Teams {
   SchoolName: string;
   Mascot: string;
@@ -9,6 +10,7 @@ interface Teams {
   State: string;
 }
 
+/* Header component */
 function Header() {
   return (
     <header>
@@ -17,6 +19,7 @@ function Header() {
   )
 }
 
+/* TeamCard component - inherit the interface */
 function TeamCard({SchoolName, Mascot, City, State}: Teams) {
   return (
     <>
@@ -28,6 +31,7 @@ function TeamCard({SchoolName, Mascot, City, State}: Teams) {
   )
 }
 
+/* TeamList component - display the list of teams */
 function TeamList(){
   const teams = CollegeBasketballTeams.teams;
   return (
@@ -41,6 +45,7 @@ function TeamList(){
     )
 }
 
+/* App component - display the header and the list of teams */
 function App() {
 
   return (
